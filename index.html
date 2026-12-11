@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B0F19">
+  <meta name="description" content="NEXORA AI؛ دستیار هوش مصنوعی برای یادگیری، برنامه‌نویسی و خلاقیت.">
+  <title>NEXORA AI | هوش مصنوعی در کنار تو</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0B0F19;
+      --panel: #151C2E;
+      --blue: #00D2FF;
+      --text: #F4F8FF;
+      --muted: #A5B1C5;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.9;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      max-width: 1100px;
+      margin: auto;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      color: var(--blue);
+      font-size: 25px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav { display: flex; gap: 22px; color: var(--muted); }
+    nav a:hover { color: var(--blue); }
+
+    .hero {
+      max-width: 1100px;
+      margin: auto;
+      padding: 100px 24px 110px;
+      text-align: center;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 16px;
+      border: 1px solid #00D2FF55;
+      border-radius: 30px;
+      color: var(--blue);
+      margin-bottom: 24px;
+      font-size: 13px;
+    }
+
+    h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.4; }
+    h1 span { color: var(--blue); }
+
+    .hero p {
+      max-width: 650px;
+      margin: 20px auto 30px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 28px;
+      border-radius: 10px;
+      background: var(--blue);
+      color: #06121B;
+      font-weight: bold;
+      transition: .2s;
+    }
+
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 8px 30px #00D2FF33; }
+
+    .secondary {
+      background: transparent;
+      color: var(--blue);
+      border: 1px solid var(--blue);
+      margin-right: 10px;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 65px 24px;
+    }
+
+    .section-title { text-align: center; font-size: 30px; margin-bottom: 12px; }
+    .section-desc { text-align: center; color: var(--muted); margin-bottom: 35px; }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .feature {
+      background: var(--panel);
+      border: 1px solid #ffffff0d;
+      border-radius: 16px;
+      padding: 25px;
+    }
+
+    .feature .icon { font-size: 30px; }
+    .feature h3 { margin: 12px 0 6px; color: var(--blue); }
+    .feature p { color: var(--muted); font-size: 14px; }
+
+    .download {
+      background: linear-gradient(135deg, #151C2E, #0d2535);
+      border: 1px solid #00D2FF33;
+      border-radius: 22px;
+      text-align: center;
+      padding: 55px 20px;
+    }
+
+    .download p { color: var(--muted); margin: 12px 0 25px; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid #ffffff12;
+      padding: 30px 15px;
+      font-size: 13px;
+    }
+
+    @media(max-width: 650px) {
+      header { flex-direction: column; gap: 15px; }
+      nav { gap: 14px; font-size: 13px; flex-wrap: wrap; justify-content: center; }
+      .hero { padding-top: 65px; }
+      .secondary { margin: 12px 0 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a class="logo" href="#">NEXORA AI</a>
+    <nav>
+      <a href="#home">خانه</a>
+      <a href="#features">امکانات</a>
+      <a href="#about">درباره ما</a>
+      <a href="#download">دانلود</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <span class="tag">نسل جدید دستیار هوش مصنوعی</span>
+      <h1>فکر کن، خلق کن،<br><span>با NEXORA AI</span></h1>
+      <p>
+        دستیار هوشمند تو برای یادگیری، برنامه‌نویسی،
+        پاسخ به پرسش‌ها و کشف ایده‌های تازه.
+      </p>
+      <a class="btn" href="#download">دانلود برنامه</a>
+      <a class="btn secondary" href="#features">آشنایی بیشتر</a>
+    </div>
+
+    <section id="features">
+      <h2 class="section-title">امکانات NEXORA AI</h2>
+      <p class="section-desc">ابزاری هوشمند برای کارهای روزمره و خلاقیت</p>
+
+      <div class="features">
+        <article class="feature">
+          <div class="icon">🤖</div>
+          <h3>گفت‌وگوی هوشمند</h3>
+          <p>پرسش‌هایت را مطرح کن و پاسخ‌های هوشمند دریافت کن.</p>
+        </article>
+
+        <article class="feature">
+          <div class="icon">💻</div>
+          <h3>برنامه‌نویسی</h3>
+          <p>برای یادگیری مفاهیم و حل مسائل برنامه‌نویسی کمک بگیر.</p>
+        </article>
+
+        <article class="feature">
+          <div class="icon">📚</div>
+          <h3>یادگیری</h3>
+          <p>موضوعات مختلف را ساده‌تر یاد بگیر و مرور کن.</p>
+        </article>
+
+        <article class="feature">
+          <div class="icon">🌐</div>
+          <h3>ترجمه و خلاصه‌سازی</h3>
+          <p>در ترجمه و خلاصه‌کردن متن‌ها از دستیار کمک بگیر.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">درباره NEXORA</h2>
+      <p class="section-desc">
+        NEXORA پروژه‌ای با هدف ساخت ابزارهای دیجیتال کاربردی،
+        ساده و هوشمند است. NEXORA AI یکی از محصولات این مجموعه است.
+      </p>
+    </section>
+
+    <section id="download">
+      <div class="download">
+        <h2>آماده‌ای شروع کنی؟</h2>
+        <p>نسخه اندروید NEXORA AI را دریافت کن.</p>
+        <a class="btn" href="NEXORA-AI.apk" download>
+          دانلود نسخه اندروید
+        </a>
+        <p style="font-size:12px;margin-top:18px">
+          نسخه اندروید · فایل APK
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>NEXORA AI © 2026</p>
+    <p>Designed by FOMILIX</p>
+  </footer>
+</body>
+</html>
